@@ -1,3 +1,6 @@
+// Name: Asiedu Herbert Kweku   ID: 22466148    Q1
+
+
 public class WalletTest {
     public static void main(String[] args) {
        MomoWallet ama = new MomoWallet("Ama Mensah", "0241234567", "1234");

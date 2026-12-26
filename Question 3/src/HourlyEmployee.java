@@ -1,3 +1,6 @@
+//Name: Asiedu Herbert Kweku   ID: 22466148   Q3
+
+
 public class HourlyEmployee  extends Employee{
     private double hourlyRate;
     private double hoursWorked;

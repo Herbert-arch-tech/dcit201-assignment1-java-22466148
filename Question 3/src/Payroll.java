@@ -1,3 +1,7 @@
+//Name: Asiedu Herbert Kweku   ID: 22466148   Q3
+
+
+
 public class Payroll {
     public static double totalPayroll(Employee[] staff) {
         double total = 0;

@@ -1,3 +1,7 @@
+//Name: Asiedu Herbert Kweku   ID: 22466148   Q2
+
+
+
 public class VehicleTest {
     public static void main(String[] args) {
         Vehicle[] vehicles = {

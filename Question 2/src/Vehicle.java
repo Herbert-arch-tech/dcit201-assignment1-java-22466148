@@ -1,3 +1,6 @@
+//Name: Asiedu Herbert Kweku   ID: 22466148   Q2
+
+
 public class Vehicle {
     private final String registrationNumber;
     private int capacity;

@@ -1,3 +1,5 @@
+// Name: Asiedu Herbert Kweku   ID: 22466148        Q1
+
 public class MomoWallet {
     private String ownerName;
     private  final String phoneNumber;

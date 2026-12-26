@@ -1,3 +1,7 @@
+//Name: Asiedu Herbert Kweku   ID: 22466148   Q3
+
+
+
 public class PayrollTest {
     public static void main(String[] args) {
         Employee[] staff = {
