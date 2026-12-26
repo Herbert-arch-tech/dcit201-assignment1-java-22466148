@@ -1,1 +1,2 @@
-# dcit201-assignment1-java-22466148
+# Name: Asiedu Herbert Kweku
+# ID: 22466148
